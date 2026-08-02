@@ -1,11 +1,29 @@
-# Thanks for visiting my Git! 👋
+# Uzair Khan
 
-## Welcome
+Web developer based in Porto, Portugal. I build full-stack web applications with the Laravel / Inertia / React stack — multi-tenant platforms, workforce and attendance management, billing, and mobile APIs.
 
-### Highlights
+## Tech
 
-|  Front-end   | Back-end   |  Full Stack   | API Development   |
-| ----------- | ----------- | ----------- | ----------- |
-| <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" width=50px height=50px> | <img src="https://camo.githubusercontent.com/f5398b1e6163bb240ecf25a8e0dbb05a161b87c3/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e253341414e64394763536a58354b625839564254665579426a30696f31676b586b424658516532664b4b59587726757371703d434155" width=50px height=50px><img src="https://pngimage.net/wp-content/uploads/2018/06/laravel-icon-png-6.png" width=50px height=50px><img src="https://d2eip9sf3oo6c2.cloudfront.net/tags/images/000/000/256/full/nodejslogo.png" width=50px height=50px>| <img src="https://pngimage.net/wp-content/uploads/2018/06/laravel-icon-png-6.png" width=50px height=50px><img src="https://d2eip9sf3oo6c2.cloudfront.net/tags/images/000/000/256/full/nodejslogo.png" width=50px height=50px> <img src="https://camo.githubusercontent.com/f5398b1e6163bb240ecf25a8e0dbb05a161b87c3/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e253341414e64394763536a58354b625839564254665579426a30696f31676b586b424658516532664b4b59587726757371703d434155" width=50px height=50px> |<img src="https://camo.githubusercontent.com/f5398b1e6163bb240ecf25a8e0dbb05a161b87c3/68747470733a2f2f656e637279707465642d74626e302e677374617469632e636f6d2f696d616765733f713d74626e253341414e64394763536a58354b625839564254665579426a30696f31676b586b424658516532664b4b59587726757371703d434155" width=50px height=50px><img src="https://pngimage.net/wp-content/uploads/2018/06/laravel-icon-png-6.png" width=50px height=50px><img src="https://d2eip9sf3oo6c2.cloudfront.net/tags/images/000/000/256/full/nodejslogo.png" width=50px height=50px>
-## About me
-* I am a professional, self-directed and motivated web developer with over 4 years of experience. I have developed websites using JavaScript frameworks, PHP frameworks, Laravel/express/React, API Development, HTML, CSS, JavaScript/jQuery frameworks, Bootstrap and MySQL.
+PHP · Laravel · Inertia.js · React · Tailwind CSS · MySQL · Node.js · Stripe · REST APIs · Git
+
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://laravel.com)
+[![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)](https://inertiajs.com)
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com)
+[![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)](https://stripe.com)
+[![REST API](https://img.shields.io/badge/REST%20API-000000?style=flat-square)](https://en.wikipedia.org/wiki/REST)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
+
+## Projects
+
+- [**Attend**](https://github.com/uzairjan/attendance_system) — multi-agency staffing and attendance platform. GPS geofencing, QR-code clock-in, role-based access (Owner / Agency / Company / Employee), rule-based attendance insights, and Stripe billing.
+- [**Chegatta**](https://chegatta.com) — marketing site for the Attend platform. Static site deployed to GitHub Pages.
+
+## Contact
+
+- GitHub: [uzairjan](https://github.com/uzairjan)
+- Company: Code Cravers
+- Location: Porto, Portugal
