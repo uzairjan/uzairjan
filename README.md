@@ -19,8 +19,8 @@ PHP · Laravel · Inertia.js · React · Tailwind CSS · MySQL · Node.js · Str
 
 ## Projects
 
-- [**Attend**](https://github.com/uzairjan/attendance_system) — multi-agency staffing and attendance platform. GPS geofencing, QR-code clock-in, role-based access (Owner / Agency / Company / Employee), rule-based attendance insights, and Stripe billing.
-- [**Chegatta**](https://chegatta.com) — marketing site for the Attend platform. Static site deployed to GitHub Pages.
+- [**Chegatta**](https://github.com/uzairjan/attendance_system) — multi-agency staffing and attendance platform. GPS geofencing, QR-code clock-in, role-based access (Owner / Agency / Company / Employee), rule-based attendance insights, and Stripe billing.
+- [**Chegatta website**](https://chegatta.com) — marketing site for the Chegatta platform. Static site deployed to GitHub Pages.
 
 ## Contact
 
