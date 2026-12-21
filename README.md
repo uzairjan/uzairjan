@@ -1,6 +1,6 @@
 # Uzair Khan
 
-Web developer based in Porto, Portugal. I build full-stack web applications with the Laravel / Inertia / React stack — multi-tenant platforms, workforce and attendance management, billing, and mobile APIs.
+Web developer based in Porto, Portugal. Founder of [Signattio](https://signattio.com), an e-signature service with evidence anyone can verify without an account. I build full-stack web applications with the Laravel / Inertia / React stack — multi-tenant platforms, workforce and attendance management, billing, and mobile APIs.
 
 ## Tech
 
@@ -19,6 +19,7 @@ PHP · Laravel · Inertia.js · React · Tailwind CSS · MySQL · Node.js · Str
 
 ## Projects
 
+- [**Signattio**](https://signattio.com) — e-signature service with evidence anyone can verify without an account. [iPhone app](https://apps.apple.com/us/app/id6824734610).
 - [**Chegatta**](https://github.com/uzairjan/attendance_system) — multi-agency staffing and attendance platform. GPS geofencing, QR-code clock-in, role-based access (Owner / Agency / Company / Employee), rule-based attendance insights, and Stripe billing.
 - [**Chegatta website**](https://chegatta.com) — marketing site for the Chegatta platform. Static site deployed to GitHub Pages.
 
@@ -27,3 +28,4 @@ PHP · Laravel · Inertia.js · React · Tailwind CSS · MySQL · Node.js · Str
 - GitHub: [uzairjan](https://github.com/uzairjan)
 - Company: Code Cravers
 - Location: Porto, Portugal
+- Website: [signattio.com](https://signattio.com)
